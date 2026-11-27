@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Rust
+/target
+**/*.rs.bk
+*.pdb
+
+# Runtime logs
+/logs
+
+# Local config that may hold account details / secrets
+/config.local.toml
+
+# macOS
+.DS_Store
